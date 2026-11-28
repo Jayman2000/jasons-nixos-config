@@ -4,10 +4,14 @@
 let
   inherit (pkgs.lib.strings) escapeNixString;
   hostSystem = pkgs.stdenv.hostPlatform.system;
-  packagesThatHaveUpdateScripts = pkgs.lib.lists.map (
+  packagesThatHaveUpdateScripts1 = pkgs.lib.lists.map (
     attrName:
     "crossOutputs.x86_64-windows.packages.${escapeNixString hostSystem}.${escapeNixString attrName}"
   ) [ "mgshdfix" ];
+  packagesThatHaveUpdateScripts2 = pkgs.lib.lists.map (
+    attrName: "packages.${escapeNixString hostSystem}.${escapeNixString attrName}"
+  ) [ "nexusmods-cli" ];
+  packagesThatHaveUpdateScripts = packagesThatHaveUpdateScripts1 ++ packagesThatHaveUpdateScripts2;
 in
 pkgs.resholve.writeScriptBin pname
   {
