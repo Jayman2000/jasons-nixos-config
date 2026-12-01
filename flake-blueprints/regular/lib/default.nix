@@ -57,7 +57,11 @@
           '';
         };
 
-      nativeBuildInputs = [ pkgs.unzip ];
+      nativeBuildInputs = [
+        pkgs.p7zip
+        pkgs.unzip
+      ];
+      sourceRoot = ".";
       preUnpack = ''
         mkdir archive-unpacked
         cd archive-unpacked

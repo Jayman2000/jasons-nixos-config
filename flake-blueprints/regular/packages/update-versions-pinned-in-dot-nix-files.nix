@@ -13,6 +13,7 @@ let
       [
         "nexusmods-cli"
         "mg1-mg2-restored-audio-mod"
+        "save-menu-sprite-change-msx"
       ];
   packagesThatHaveUpdateScripts = packagesThatHaveUpdateScripts1 ++ packagesThatHaveUpdateScripts2;
 in
