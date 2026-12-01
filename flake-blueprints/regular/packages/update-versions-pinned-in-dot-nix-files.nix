@@ -11,7 +11,7 @@ let
   packagesThatHaveUpdateScripts2 = pkgs.lib.lists.map (
     attrName:
     "packages.${escapeNixString hostSystem}.${escapeNixString attrName}"
-  ) [ "nexusmods-cli" "mg1-mg2-restored-audio-mod" ];
+  ) [ "nexusmods-cli" "mg1-mg2-restored-audio-mod" "save-menu-sprite-change-msx" ];
   packagesThatHaveUpdateScripts = packagesThatHaveUpdateScripts1 ++ packagesThatHaveUpdateScripts2;
 in
 pkgs.resholve.writeScriptBin pname
