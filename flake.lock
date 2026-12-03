@@ -126,16 +126,15 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1795606639,
-        "narHash": "sha256-yTfWfW56I+PDsF+jXm4FM/zokw+7BM93KzvB1fx2Tk8=",
-        "ref": "refs/heads/multiple-blueprints",
-        "rev": "2f91e303d96fd8c17ea14203265c253a108cb6ba",
-        "revCount": 116,
+        "lastModified": 1796330041,
+        "narHash": "sha256-9zGyQ1/vtl3R+c7YTouyYjqLeJ/OV9Ly6tff5HkpOm0=",
+        "ref": "refs/heads/main",
+        "rev": "c83937bd6e8b4ff3755a527a88a51270e8abc51f",
+        "revCount": 117,
         "type": "git",
         "url": "https://codeberg.org/JasonYundt/jasons-nix-flake-style-guide.git"
       },
       "original": {
-        "ref": "refs/heads/multiple-blueprints",
         "type": "git",
         "url": "https://codeberg.org/JasonYundt/jasons-nix-flake-style-guide.git"
       }

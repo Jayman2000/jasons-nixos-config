@@ -15,10 +15,7 @@
     };
     jasons-nix-flake-style-guide = {
       # editorconfig-checker-disable
-      # TODO: Switch back to using jasons-nix-flake-style-guide’s default
-      # branch once the multiple-blueprints branch has been merged into
-      # jasons-nix-flake-style-guide’s default branch.
-      url = "git+https://codeberg.org/JasonYundt/jasons-nix-flake-style-guide.git?ref=refs/heads/multiple-blueprints";
+      url = "git+https://codeberg.org/JasonYundt/jasons-nix-flake-style-guide.git";
       # editorconfig-checker-enable
       inputs = {
         blueprint.follows = "blueprint";
