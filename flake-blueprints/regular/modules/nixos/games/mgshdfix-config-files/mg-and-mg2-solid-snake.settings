@@ -1,0 +1,256 @@
+[Both Games]
+Developer Menu=0
+Doors Check Inventory for Keycards=0
+Open Developer Menu="F8"
+
+[Bugfixes]
+Boost Reverb Volume=1
+Depth of Field Blur Strength=10.000000
+Fix  High  CPU  Usage="Full"
+Fix Achievement Stat Tracking=1
+Fix Aiming After Equip=1
+Fix Aiming On Full Tilt=1
+Fix Alt-Tab Loading Bugs=1
+Fix Broken PS2 Visual Effects=1
+Fix Depth of Field="Quality"
+Fix Dropped Item Toss=1
+Fix Emissive Textures=1
+Fix Film Grain=1
+Fix Lighting Bounding Boxes=1
+Fix M92 Laser Origin in FPV=1
+Fix Motion Trails="Full (Gameplay + Cutscenes)"
+Fix Mouse Cursor Showing=1
+Keep Radar Type From Save=1
+Reverb Volume Multiplier=1.400000
+Show Alert Status With Radar Off=1
+
+[CAUTION - THIS WILL RESET ALL ACHIEVEMENTS]
+Reset All Achievements=0
+Safety Switch=0
+
+[Camera Positioning]
+Disable HD Collection Camera Positioning=0
+HD Collection Camera Toggle="F6"
+
+[Caption Settings]
+Caption Opacity (%)=100
+Caption Outline Opacity (%)=100
+Caption Size (%)=100
+
+[Controller Settings]
+Button Icons="PlayStation 2"
+DualShock Rumble Strength (%)=100
+Dualshock 2 && 3 Controller Support=0
+Restore PS2 Pressure Sensitive Binds=0
+Set Menu OK && Cancel Button="East for OK"
+
+[DISABLE STEAM ACHIEVEMENTS]
+Disable Unlocking Steam Achievements=0
+
+[Damaged Steam Cloud Save Data Fix]
+Enable Console Notification When Fixed=1
+Fix Mode="Move Outdated Save Data to Backup Folder"
+
+[Debugging]
+Debug Logging=0
+Loose Audio Debug Logging="Disabled"
+Start Game in Developer Menu=0
+
+[Difficulty Restoration]
+Enable Grenade Cooking=0
+Restore PS2 Solidus Choking Difficulty="Disabled"
+Toggle Grenade Cooking="Num9"
+
+[Enable Game Warnings]
+Warn When FSR Upscaling is Enabled=1
+Warn When Game is Muted=1
+Warn When Missing Major Bugfix Mods=1
+Warn When Save Files Are Read-Only=1
+Warn When Save Folders Not Writable=1
+Warn When Windows Slideshow Enabled=1
+
+[Enhancements and Tweaks]
+Anisotropic Filtering Level=16
+Correct Aspect Ratio to 4:3=1
+Correct Gamma Levels=1
+Crop Overscan Area=1
+Enable SMAA Anti-Aliasing=1
+High Resolution Font=1
+Nearest Neighbor Texture Filtering=0
+Opening Narration Outline (MG2)=1
+Reduce Photosensitive Effects=0
+
+[First Person Shooter Mode]
+Enable First Person Shooter Mode=0
+First Person Shooter - Movement Enabled By Default=1
+Keep First Person View Across Rooms=0
+Tap to Keep First Person View Active=0
+Toggle First Person Shooter Mode="Right"
+Toggle First Person Shooter Movement="Down"
+Toggle Tap for First Person View="Up"
+
+[Hotkeys]
+Capture Hotkeys While Alt Tabbed=1
+Cycle Wireframe Mode="End"
+Return to Developer Menu="F8"
+Toggle Vector Line Fixes="Insert"
+
+[Internal Resolution / Render Scale (+ Downsampling / Supersampling / 21:9+ and 4:3 Support)]
+Render Height=0
+Render Width=0
+
+[Keep Aiming After Firing]
+Always Keep Aiming=0
+While Holding Lock On=1
+While in FPS Mode=0
+While in First Person=1
+
+[Language Settings]
+Game Language="en"
+Game Region="eu"
+
+[Launcher and Splashscreens]
+MSX Skip Launcher Game="Metal Gear (MSX)"
+Skip In-Game Splashscreens=0
+Skip Launcher=0
+Skip Launcher Splashscreens=0
+
+[MGS2 Community Bugfix Compilation Integration]
+Restore Title Screen 2 Color Swapping=1
+Retro MSX Colonel Sprite="Disabled"
+
+[Metal Gear 1]
+Restore Boss Names=0
+Restore Opening Sprites=1
+Restore Snake Radio Sprites=1
+
+[Metal Gear 1 - (Affects Speedruns)]
+Fix Guard Spawning=1
+Fix Scorpion Pathing=1
+
+[Metal Gear 2]
+Decensor Sauna Guard=0
+Restore Boss Names=0
+Restore Cigarette Idle Animations=1
+Restore Door Sprites=1
+Restore Elevator Floor Lamps=1
+Restore Lighter Flame=1
+Restore Medical and Cigarette Sprites=1
+Restore Original Character Sprites=0
+Restore Outdoor Artwork=1
+Restore Outdoor Palettes=1
+
+[Metal Gear 2 - (Affects Speedruns)]
+Correct Companion Follow Speed=1
+Disable Cigarette Health Loss=0
+Fix Outgoing Call Timing=1
+Restore Bridge of Sorrow Cutscene=1
+Restore Bridge of Sorrow Fence=1
+Restore Elevator Timings=1
+Restore Ending Timings=1
+Restore Original Pitfalls=1
+Restore Wind Behavior=1
+Retranslated MSX Script=0
+
+[Model Quality && Level of Detail Enhancements]
+Always Show Grass=1
+Always Show Weapon Shell Casings=1
+Blend Particle Effect Sprites=0
+Custom Grass Distance Multiplier=1.000000
+Force High Quality Characters=1
+Increase Shadow Resolution=1
+Make Snake's Bandana Heavier=0
+Toggle Always Show Grass="Page Up"
+
+[Modloading Support]
+Load Loose Audio Files=1
+Replacement Audio Normalization="Match Game Volume"
+
+[Mouse Sensitivity]
+Invert Third Person X Axis=0
+Invert Third Person Y Axis=0
+Override Mouse Sensitivity=0
+Third Person X Sensitivity=1.000000
+Third Person Y Sensitivity=0.600000
+Use Raw Mouse Input=1
+X Multiplier=1
+Y Multiplier=1
+
+[Skips]
+Ending=0
+Olga Taunt=0
+Stillman=0
+Sword Training=0
+
+[Speedrunner Settings]
+Fix In-Game Timer Loading Pause=1
+Force RTC Hostage Type="Normal"
+Gameplay Stats Overlay="Disabled"
+Load Optimizations="Preload Only"
+Make Pause Stop IGT=1
+Restore SoL Elevator Glitch=0
+Show Pressure Level Overlay=0
+
+[System Specific Fixes]
+Audio Output Mode="Stereo (2.0)"
+Disable Windows Fullscreen Optimization=0
+Force Dedicated GPU=1
+Limit Game to 2 CPU Cores=0
+
+[Third Person Freecam]
+Camera - Zoom In Hotkey="WheelUp"
+Camera - Zoom Out Hotkey="WheelDown"
+Camera - Zoom Reset Hotkey="Mouse4"
+Camera - Zoom Speed=25
+Camera - Zoom Step Amount=250
+Enable Third Person Freecam=0
+Horizontal Camera Sensitivity=0.600000
+Inherit Camera Rotation=0
+Inherit Camera Rotation Toggle="NumMultiply"
+Invert Joystick X Axis=0
+Invert Joystick Y Axis=0
+Invert Mouse X Axis=0
+Invert Mouse Y Axis=0
+Max Camera Distance=4000
+Mouse X Sensitivity=1.000000
+Mouse Y Sensitivity=1.000000
+Third Person View Toggle="Mouse5"
+Vertical Camera Sensitivity=0.400000
+
+[Ultra-Wide / 16:10+]
+Fix Aspect Ratio=1
+Fix FOV=1
+Fix Framebuffer=1
+Lock HUD && Movies to 16:9=0
+
+[Update Notifications]
+Check For MGSHDFix Updates=1
+In-Game Update Notifications=1
+
+[Various]
+Cache Override File Lookups=1
+Camera Triggers Steam Screenshot=1
+Custom Lifebar Name="LIFE"
+Enable Radar in Snake Tales=0
+Fix Vamp Punch Damage Type=0
+Force Sunglasses="Normal"
+High Frequency Blade Anywhere=0
+Pause On Focus Loss=0
+Restore Japanese Phone Ringtone=1
+Restore Main Menu Voiceovers=1
+Restore Node DoB && Bloodtype Entry=1
+Restore Original Dogtag Names=1
+Restore PS2 Memory Card Strings=0
+Restore SoL Radar Rotation=0
+T.Goggle Color Cycle Hotkey="Num7"
+Thermal Goggle Default Palette="Substance"
+Thermal Goggle Palette Swapping=0
+Use Character Names for Lifebar=0
+Use Custom Lifebar Name=0
+
+[Window Settings]
+Enable Resolution Overrides=1
+Fullscreen, Borderless, and Windowed="Borderless Fullscreen"
+Window Height=0
+Window Width=0
+

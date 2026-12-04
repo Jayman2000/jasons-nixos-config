@@ -126,11 +126,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1782265284,
-        "narHash": "sha256-npnkOYlZKJYZWtv5+18vBNHPTnOk6QUdYAASQFPWtR8=",
+        "lastModified": 1796330041,
+        "narHash": "sha256-9zGyQ1/vtl3R+c7YTouyYjqLeJ/OV9Ly6tff5HkpOm0=",
         "ref": "refs/heads/main",
-        "rev": "79753a1add1bd11d3950b710ab79e5f3ef22f6fe",
-        "revCount": 108,
+        "rev": "c83937bd6e8b4ff3755a527a88a51270e8abc51f",
+        "revCount": 117,
         "type": "git",
         "url": "https://codeberg.org/JasonYundt/jasons-nix-flake-style-guide.git"
       },
@@ -225,11 +225,39 @@
         "nixpkgs": "nixpkgs",
         "nur": "nur",
         "plasma-manager": "plasma-manager",
+        "steam-config-nix": "steam-config-nix",
         "systems": [
           "jasons-nix-flake-style-guide",
           "systems"
         ],
         "treefmt-nix": "treefmt-nix"
+      }
+    },
+    "steam-config-nix": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "systems": [
+          "systems"
+        ]
+      },
+      "locked": {
+        "lastModified": 1787302388,
+        "narHash": "sha256-yxf4VNstB9G8EQnhuDQv1bO/l7OJiDJRMQMZTElXhDA=",
+        "owner": "different-name",
+        "repo": "steam-config-nix",
+        "rev": "0be0e63afbe6a9bb0fdacf190c0c5219e7889c64",
+        "type": "github"
+      },
+      "original": {
+        "owner": "different-name",
+        "ref": "refs/tags/v0.6.0",
+        "repo": "steam-config-nix",
+        "type": "github"
       }
     },
     "systems": {
