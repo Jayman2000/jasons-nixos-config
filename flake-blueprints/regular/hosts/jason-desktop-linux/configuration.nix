@@ -44,7 +44,7 @@
   swapDevices = [
     {
       # TODO: Why does “UUID=” not work here?
-      device = "/dev/disk/by-uuid/e17575bf-fa97-455c-9831-46e171b5ae53";
+      device = "/dev/disk/by-partlabel/NixOS\\x20Swap";
     }
   ];
 
