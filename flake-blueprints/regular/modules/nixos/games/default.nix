@@ -27,6 +27,7 @@
     in
     [
       customVkquake
+      perSystem.self.metal-gear-desktop-entry
       pkgs.prismlauncher
       pkgs.vmtouch
     ];
