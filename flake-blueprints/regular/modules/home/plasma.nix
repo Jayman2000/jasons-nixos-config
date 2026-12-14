@@ -1,7 +1,12 @@
 # SPDX-License-Identifier: CC0-1.0
 # SPDX-FileCopyrightText: 2025 Jason Yundt <jason@jasonyundt.email>
 { inputs, ... }:
-{ ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 {
   imports = [ inputs.plasma-manager.homeModules.plasma-manager ];
   programs.plasma = {
@@ -58,5 +63,31 @@
       };
       transitionTime = 60;
     };
+  };
+  # Disable the Baloo file indexer.
+  systemd.user.services.disableBaloo = {
+    Install.WantedBy = [ "default.target" ];
+    Unit = {
+      Before = [ "default.target" ];
+      Description = "Disable KDE file indexing";
+    };
+    Service.ExecStart =
+      pkgs.resholve.writeScript "disable-baloo"
+        {
+          interpreter = lib.meta.getExe pkgs.bash;
+          inputs = [ pkgs.kdePackages.baloo ];
+          # TODO: Contribute to Nixpkgs or resholve so that this isn’t
+          # necessary.
+          execer = [
+            "cannot:${lib.meta.getExe' pkgs.kdePackages.baloo "balooctl6"}"
+          ];
+        }
+        ''
+          set -o errexit -o nounset -o pipefail
+          set -o xtrace
+
+          balooctl6 disable
+          balooctl6 purge
+        '';
   };
 }
