@@ -112,7 +112,7 @@ Game Region="eu"
 [Launcher and Splashscreens]
 MSX Skip Launcher Game="Metal Gear (MSX)"
 Skip In-Game Splashscreens=0
-Skip Launcher=0
+Skip Launcher=1
 Skip Launcher Splashscreens=0
 
 [MGS2 Community Bugfix Compilation Integration]
